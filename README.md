@@ -26,7 +26,7 @@ I'm interested in applied machine learning — from retrieval and semantic searc
 `MySQL` · `MongoDB`
 
 **AI Agents**
-`Agent skill development`
+`Agent Skill Development` · `LangChain / LangGraph`
 
 **Programming Languages**
 `Python` · `C++` · `JavaScript` · `TypeScript`
