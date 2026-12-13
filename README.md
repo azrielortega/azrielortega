@@ -1,4 +1,4 @@
-### Hi, I'm Azriel 👋
+### Hi, I'm Matt👋
 
 Data Science student based in Milan 🇮🇹, building with LLMs & ML.
 
