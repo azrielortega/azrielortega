@@ -2,7 +2,7 @@
 
 Data Science student based in Milan 🇮🇹, building with LLMs & ML.
 
-I'm interested in applied machine learning — from retrieval and semantic search to interpretable, production-minded data pipelines. Currently exploring how to make LLM-powered systems faster and more efficient.
+I'm interested in AI development, especially agentic software: systems where LLM-powered agents plan, use tools, and work together to get real tasks done. I'm currently exploring agent orchestration, multi-agent workflows, and how to design AI systems that are reliable, efficient, and production-ready.
 
 ---
 
